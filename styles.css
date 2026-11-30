@@ -1,1 +1,21 @@
 /* css styles */
+.bi-orcid::before,
+.bi-googlescholar::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  -webkit-mask: no-repeat center / contain;
+  mask: no-repeat center / contain;
+}
+.bi-orcid::before { 
+  -webkit-mask-image: url("icons/orcid.svg");
+  mask-image: url("icons/orcid.svg");
+}
+.bi-googlescholar::before {
+  -webkit-mask-image: url("icons/googlescholar.svg");
+  mask-image: url("icons/googlescholar.svg");
+}
+
+

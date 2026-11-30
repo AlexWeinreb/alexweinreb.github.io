@@ -1,1 +1,1 @@
-Sitemap: https://alexweinreb.github.io/AlexWeinreb/sitemap.xml
+Sitemap: https://alexweinreb.github.io/sitemap.xml

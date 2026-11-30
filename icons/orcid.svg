@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   width="800px"
+   height="800px"
+   viewBox="0 0 1024 1024"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="orcid.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.96625"
+     inkscape:cx="400.51746"
+     inkscape:cy="400"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     id="circle1"
+     style="fill:#808080"
+     d="M 512 0 A 512 512 0 0 0 0 512 A 512 512 0 0 0 512 1024 A 512 512 0 0 0 1024 512 A 512 512 0 0 0 512 0 z M 348.5 252.4 C 366.8 252.4 381.6 267.5 381.6 285.5 C 381.6 303.5 366.9 318.6 348.5 318.6 C 330.2 318.6 315.4 303.5 315.4 285.5 C 315.4 267.2 330.1 252.4 348.5 252.4 z M 323.3 358.5 L 373.7 358.5 L 373.7 709.3 L 323.3 709.3 L 323.3 358.5 z M 447.7 358.5 L 583.9 358.5 C 713.6 358.5 770.6 451.2 770.6 534 C 770.6 624.1 700.2 709.5 584.6 709.5 L 447.7 709.5 L 447.7 358.5 z M 498.1 404.1 L 498.1 664.1 L 578.3 664.1 C 692.6 664.1 718.8 577.3 718.8 534.1 C 718.8 463.7 673.9 404.1 575.7 404.1 L 498.1 404.1 z " />
+</svg>
