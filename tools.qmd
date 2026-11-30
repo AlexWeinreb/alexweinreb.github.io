@@ -1,0 +1,162 @@
+---
+title: "Tools"
+format: html
+description: "Apps and R packages, mostly for *C. elegans* research"
+---
+
+
+Some tools I've written along the way. Most are useful for people working with
+*C. elegans*; a couple are more general. Bug reports and suggestions are welcome
+on the GitHub repositories.
+
+## Worm tools
+
+### Web apps (no programming required)
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+![](images/tools/screenshot_worm_timeline.png){.card-img-top}
+
+::: {.card-body}
+**worm_timeline**
+
+[Web app]{.badge .text-bg-primary}
+
+Plot the duration of *C. elegans* developmental stages and predict the age of
+a population at a given temperature. Useful to plan experiments.
+
+[<i class="bi bi-box-arrow-up-right"></i> Open the app](https://alexweinreb.github.io/worm_timeline/worm_timeline2.html){.btn .btn-sm .btn-outline-primary}
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/worm_timeline){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+![](images/tools/screenshot_worm_larval_expr.png){.card-img-top}
+
+::: {.card-body}
+**wormLarvalExpr**
+
+[Shiny app]{.badge .text-bg-primary}
+
+Plot the expression of selected genes across larval development.
+
+[<i class="bi bi-box-arrow-up-right"></i> Open the app](https://alexweinreb-wormlarvalexpr.share.connect.posit.cloud/){.btn .btn-sm .btn-outline-primary}
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/wormLarvalExpr){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+![](images/tools/screenshot_worm_drawer.png){.card-img-top}
+
+::: {.card-body}
+**Worm Neurons Drawer**
+
+[Shiny app]{.badge .text-bg-primary}
+
+Draw the position of selected neurons on a schematic worm. Can be used to predict expression pattern of known marker.
+
+[<i class="bi bi-box-arrow-up-right"></i> Open the app](https://alexis-weinreb.shinyapps.io/worm_drawer/){.btn .btn-sm .btn-outline-primary}
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/worm_drawer){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+:::
+
+### R packages
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+::: {.card-body}
+**wbData**
+
+[R package]{.badge .text-bg-success}
+
+Download and load WormBase gene IDs, names and annotations in R, and convert
+between identifiers. Note: with Wormbase stopping its updates, this package may become deprecated.
+
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/wbData){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+::: {.card-body}
+**wormbaseEnrich**
+
+[R package]{.badge .text-bg-success}
+
+Run WormBase's gene set enrichment analysis (tissue, phenotype and GO terms)
+from R.
+
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/wormbaseEnrich){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+::: {.card-body}
+**wormDatasets**
+
+[R package]{.badge .text-bg-success}
+
+A few *C. elegans* datasets that were useful to me at some point, packaged so they can be loaded in R easily (list of RNA-binding proteins, list of putative splice factors, gene families, genes by expression pattern, neurons and their characteristics).
+
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/wormDatasets){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+::: {.card-body}
+**manders1D**
+
+[R package]{.badge .text-bg-success}
+
+Compute a one-dimensional Manders' coefficient to quantify colocalization along
+a line, such as a neurite.
+
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/manders1D){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+:::
+
+
+
+## Other tools
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6 .g-col-xl-4}
+::: {.card .h-100}
+::: {.card-body}
+**biotools_npp**
+
+[Notepad++ plugin]{.badge .text-bg-secondary}
+
+Common sequence manipulations directly in Notepad++: reverse complement,
+translation, and more.
+
+[<i class="bi bi-journal-text"></i> Blog post](posts/notepad_plus_plus_plugin/index.qmd){.btn .btn-sm .btn-outline-primary}
+[<i class="bi bi-github"></i> Code](https://github.com/AlexWeinreb/biotools_npp){.btn .btn-sm .btn-outline-secondary}
+:::
+:::
+:::
+
+
+
+:::

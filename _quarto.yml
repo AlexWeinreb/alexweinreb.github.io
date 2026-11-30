@@ -1,11 +1,14 @@
 project:
   type: website
+  resources:
+    - icons/
 
 website:
   title: "AlexWeinreb"
   site-url: https://alexweinreb.github.io
   navbar:
     right:
+      - tools.qmd
       - about.qmd
       - icon: github
         href: https://github.com/AlexWeinreb

@@ -4,16 +4,25 @@ image: profile.jpg
 about:
   template: jolla
   links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com
+    - icon: orcid
+      text: ORCID
+      href: https://orcid.org/0000-0002-3995-6072
+    - icon: googlescholar
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=L7HDusUAAAAJ&hl=en
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
+      href: https://www.linkedin.com/in/alexis-weinreb-81a20815/
     - icon: github
       text: Github
-      href: https://github.com
+      href: https://github.com/AlexWeinreb
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/alexiswe.bsky.social
 
 ---
 
-About this blog
+I'm Alexis Weinreb, a postdoctoral researcher in the Quantitative Developmental Biology team in the Physics of Cells and Cancer (CNRS UMR168) at Institut Curie, Paris. I study temporal patterning in *C. elegans*, combining genetics, transcriptomics, and modeling approaches.
+
+I have written a few R packages and Shiny apps for worm research, which you can find on the [Tools](tools.qmd) page.
+
