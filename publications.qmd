@@ -1,0 +1,139 @@
+---
+title: "Publications"
+page-layout: article
+title-block-banner: true
+---
+
+
+
+
+## Resulting from postdoctoral work, Hammarlund lab, 2019-2025
+
+
+### CeNGEN project
+
+#### 2026
+
+**A gene expression atlas of a juvenile nervous system.**\
+Taylor S.R., Olson C., Ripoll-Sanchez L., … **Weinreb A.**, … Hobert O.,
+Miller D.M. III\
+Accepted at *Cell Genomics*, 2026.\
+[Preprint](https://doi.org/10.1101/2025.11.21.689793){.btn .btn-sm .btn-outline-primary}
+
+
+
+
+#### 2025
+
+**CellSpliceNet: Interpretable multimodal modeling of alternative splicing across neurons in *C. elegans*.**\
+Afrasiyabi A., Kovalic J., Castro E., Liu C., **Weinreb A.**, Varol E.,
+Hobert O., Miller D.M. III, Hammarlund M., Krishnaswamy S.\
+*bioRxiv*, 2025.\
+[Preprint](https://doi.org/10.1101/2025.06.22.660966){.btn .btn-sm .btn-outline-primary}
+
+
+**Alternative splicing across the *C. elegans* nervous system.**\
+**Weinreb A.**, Varol E., Barrett A., McWhirter R.M., Taylor S.R., Courtney I.,
+Basavaraju M., Poff A., Tipps J.A., Collings B., The CeNGEN Consortium,
+Krishnaswamy S., Miller D.M. III, Hammarlund M.\
+*Nature Communications*, 2025.\
+[Article (open access)](https://doi.org/10.1038/s41467-025-58293-5){.btn .btn-sm .btn-outline-primary}
+
+
+**Integrating bulk and single cell RNA-seq refines transcriptomic profiles of specific *C. elegans* neurons.**\
+Barrett A., Varol E., **Weinreb A.**, Taylor S., McWhirter R., Cros C.,
+Basavaraju M., Poff A., Tipps J., Majeed M., Vidal B., Wang C., Yemini E.,
+Bayer E., Sun H., Hobert O., Miller D., Hammarlund M.\
+*eLife*, 2025.\
+[Article (open access)](https://doi.org/10.7554/eLife.106183){.btn .btn-sm .btn-outline-primary}
+
+
+
+#### 2023
+
+
+**The neuropeptidergic connectome of *C. elegans*.**\
+Ripoll-Sanchez L., Watteyne J., Sun H., Fernandez R., Taylor S.,
+**Weinreb A.**, Bentley B., Hammarlund M., Miller D., Hobert O., Beets I.,
+Vértes P., Schafer W.\
+*Neuron*, 2023.\
+[Article (open access)](https://doi.org/10.1016/j.neuron.2023.09.043){.btn .btn-sm .btn-outline-primary}
+
+
+#### 2021
+
+**A head-to-head comparison of ribodepletion and polyA selection approaches for *C. elegans* low input RNA-sequencing libraries.**\
+Barrett A., McWhirter R., Taylor S.R., **Weinreb A.**, Miller D.M.,
+Hammarlund M.\
+*G3: Genes, Genomes, Genetics*, 2021.\
+[Article (open access)](https://doi.org/10.1093/g3journal/jkab121){.btn .btn-sm .btn-outline-primary}
+
+**Molecular topography of an entire nervous system.**\
+Taylor S.R., Santpere G., **Weinreb A.**, Barrett A., Reilly M.B., ... Hobert O.,
+Miller D.M. III\
+*Cell*, 2021.\
+[Article (open access)](https://doi.org/10.1016/j.cell.2021.06.023){.btn .btn-sm .btn-outline-primary}
+[CeNGEN data](https://www.cengen.org){.btn .btn-sm .btn-outline-secondary}
+
+
+
+### Other projects
+
+#### 2026
+
+**Systematic identification of oscillatory gene expression in single cell types.**\
+**Weinreb A.**, Swope R., Burnett J., Fung W., Basavaraju M., Hammarlund M.,
+Heiman M.\
+Accepted at *EMBO Journal*, 2026.\
+[Preprint](https://doi.org/10.1101/2025.09.02.673125){.btn .btn-sm .btn-outline-primary}
+
+
+
+#### 2023
+
+**Polarized localization of kinesin-1 and RIC-7 drives axonal mitochondria anterograde transport.**\
+Wu Y., Ding C., **Weinreb A.**, Manning L., Swaim G., Yogev S.,
+Colón-Ramos D., Hammarlund M.\
+*Journal of Cell Biology*, 2023.\
+[Article (open access)](https://doi.org/10.1083/jcb.202305105){.btn .btn-sm .btn-outline-primary}
+
+
+
+
+## Resulting from PhD work, Bessereau lab, 2014-2018 
+
+#### 2026
+
+**Activity-dependent termination of SAB motor neuron outgrowth in *C. elegans*.**\
+**Weinreb A.**, Nguyen M.D., Lemaitre Q., Granger L., Jospin M.,
+Bessereau J.-L.\
+Accepted at *Genetics*, 2026.\
+[Preprint](https://doi.org/10.1101/2025.09.05.674448){.btn .btn-sm .btn-outline-primary}
+
+
+**A trans-synaptic IgLON adhesion molecular complex directly contacts and clusters a nicotinic receptor.**\
+Mialon M., Patrash L., **Weinreb A.**, Ozkan E., Bessereau J.-L.,
+Pinan-Lucarré B.\
+*Nature Communications*, 2026.\
+[Article (open access)](https://doi.org/10.1038/s41467-025-68141-1){.btn .btn-sm .btn-outline-primary}
+
+#### 2015
+
+**Transcriptional coordination of synaptogenesis and neurotransmitter signaling.**\
+Kratsios P., Pinan-Lucarré B., Kerk S.Y., **Weinreb A.**, Bessereau J.-L.,
+Hobert O.\
+*Current Biology*, 2015.\
+[Article (open access)](https://doi.org/10.1016/j.cub.2015.03.028){.btn .btn-sm .btn-outline-primary}
+
+
+
+## Resulting from older work
+
+#### 2015
+
+**Four-winged flapping flyer in forward flight.**\
+Godoy-Diana R., Jain P., Centeno M., **Weinreb A.**, Thiria B.\
+In Klapp et al. (eds.), *Selected Topics of Computational and Experimental
+Fluid Mechanics*, pp. 147–158. Springer, 2015.\
+[Chapter](https://doi.org/10.1007/978-3-319-11487-3_8){.btn .btn-sm .btn-outline-primary}
+
