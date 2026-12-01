@@ -1,7 +1,8 @@
 ---
 title: "Tools"
-format: html
 description: "Apps and R packages, mostly for the *C. elegans* researcher"
+page-layout: full
+title-block-banner: true
 ---
 
 

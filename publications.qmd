@@ -12,6 +12,8 @@ title-block-banner: true
 
 ### CeNGEN project
 
+[Main website](https://www.cengen.org){.btn .btn-sm .btn-outline-secondary}
+
 #### 2026
 
 **A gene expression atlas of a juvenile nervous system.**\
@@ -19,6 +21,7 @@ Taylor S.R., Olson C., Ripoll-Sanchez L., … **Weinreb A.**, … Hobert O.,
 Miller D.M. III\
 Accepted at *Cell Genomics*, 2026.\
 [Preprint](https://doi.org/10.1101/2025.11.21.689793){.btn .btn-sm .btn-outline-primary}
+[App](https://cengen.shinyapps.io/L1app/){.btn .btn-sm .btn-outline-secondary}
 
 
 
@@ -37,7 +40,9 @@ Hobert O., Miller D.M. III, Hammarlund M., Krishnaswamy S.\
 Basavaraju M., Poff A., Tipps J.A., Collings B., The CeNGEN Consortium,
 Krishnaswamy S., Miller D.M. III, Hammarlund M.\
 *Nature Communications*, 2025.\
-[Article (open access)](https://doi.org/10.1038/s41467-025-58293-5){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1038/s41467-025-58293-5){.btn .btn-sm .btn-outline-primary}
+[Apps](https://www.cengen.org/cengen-splicing-data-portal/){.btn .btn-sm .btn-outline-secondary}
+
 
 
 **Integrating bulk and single cell RNA-seq refines transcriptomic profiles of specific *C. elegans* neurons.**\
@@ -45,8 +50,8 @@ Barrett A., Varol E., **Weinreb A.**, Taylor S., McWhirter R., Cros C.,
 Basavaraju M., Poff A., Tipps J., Majeed M., Vidal B., Wang C., Yemini E.,
 Bayer E., Sun H., Hobert O., Miller D., Hammarlund M.\
 *eLife*, 2025.\
-[Article (open access)](https://doi.org/10.7554/eLife.106183){.btn .btn-sm .btn-outline-primary}
-
+[Article](https://doi.org/10.7554/eLife.106183){.btn .btn-sm .btn-outline-primary}
+[App](http://bulk.cengen.org:3838/Bulk_Integrated_viz/){.btn .btn-sm .btn-outline-secondary}
 
 
 #### 2023
@@ -57,7 +62,7 @@ Ripoll-Sanchez L., Watteyne J., Sun H., Fernandez R., Taylor S.,
 **Weinreb A.**, Bentley B., Hammarlund M., Miller D., Hobert O., Beets I.,
 Vértes P., Schafer W.\
 *Neuron*, 2023.\
-[Article (open access)](https://doi.org/10.1016/j.neuron.2023.09.043){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1016/j.neuron.2023.09.043){.btn .btn-sm .btn-outline-primary}
 
 
 #### 2021
@@ -66,14 +71,14 @@ Vértes P., Schafer W.\
 Barrett A., McWhirter R., Taylor S.R., **Weinreb A.**, Miller D.M.,
 Hammarlund M.\
 *G3: Genes, Genomes, Genetics*, 2021.\
-[Article (open access)](https://doi.org/10.1093/g3journal/jkab121){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1093/g3journal/jkab121){.btn .btn-sm .btn-outline-primary}
 
 **Molecular topography of an entire nervous system.**\
 Taylor S.R., Santpere G., **Weinreb A.**, Barrett A., Reilly M.B., ... Hobert O.,
 Miller D.M. III\
 *Cell*, 2021.\
-[Article (open access)](https://doi.org/10.1016/j.cell.2021.06.023){.btn .btn-sm .btn-outline-primary}
-[CeNGEN data](https://www.cengen.org){.btn .btn-sm .btn-outline-secondary}
+[Article](https://doi.org/10.1016/j.cell.2021.06.023){.btn .btn-sm .btn-outline-primary}
+[App](https://cengen.shinyapps.io/L4app/){.btn .btn-sm .btn-outline-secondary}
 
 
 
@@ -95,7 +100,7 @@ Accepted at *EMBO Journal*, 2026.\
 Wu Y., Ding C., **Weinreb A.**, Manning L., Swaim G., Yogev S.,
 Colón-Ramos D., Hammarlund M.\
 *Journal of Cell Biology*, 2023.\
-[Article (open access)](https://doi.org/10.1083/jcb.202305105){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1083/jcb.202305105){.btn .btn-sm .btn-outline-primary}
 
 
 
@@ -115,7 +120,7 @@ Accepted at *Genetics*, 2026.\
 Mialon M., Patrash L., **Weinreb A.**, Ozkan E., Bessereau J.-L.,
 Pinan-Lucarré B.\
 *Nature Communications*, 2026.\
-[Article (open access)](https://doi.org/10.1038/s41467-025-68141-1){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1038/s41467-025-68141-1){.btn .btn-sm .btn-outline-primary}
 
 #### 2015
 
@@ -123,7 +128,7 @@ Pinan-Lucarré B.\
 Kratsios P., Pinan-Lucarré B., Kerk S.Y., **Weinreb A.**, Bessereau J.-L.,
 Hobert O.\
 *Current Biology*, 2015.\
-[Article (open access)](https://doi.org/10.1016/j.cub.2015.03.028){.btn .btn-sm .btn-outline-primary}
+[Article](https://doi.org/10.1016/j.cub.2015.03.028){.btn .btn-sm .btn-outline-primary}
 
 
 
