@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://alexweinreb.github.io/tools.html</loc>
-    <lastmod>2026-11-30T23:42:49.366Z</lastmod>
+    <lastmod>2026-12-01T20:59:29.097Z</lastmod>
   </url>
   <url>
-    <loc>https://alexweinreb.github.io/posts/most_studied_genes/index.html</loc>
-    <lastmod>2026-11-30T23:42:49.352Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alexweinreb.github.io/index.html</loc>
-    <lastmod>2026-11-30T23:42:49.284Z</lastmod>
-  </url>
-  <url>
-    <loc>https://alexweinreb.github.io/about.html</loc>
-    <lastmod>2026-11-30T23:42:49.268Z</lastmod>
+    <loc>https://alexweinreb.github.io/posts/notepad_plus_plus_plugin/index.html</loc>
+    <lastmod>2026-11-30T23:42:49.354Z</lastmod>
   </url>
   <url>
     <loc>https://alexweinreb.github.io/posts/copy_pasting_from_WSL/index.html</loc>
     <lastmod>2026-11-30T23:42:49.288Z</lastmod>
   </url>
   <url>
-    <loc>https://alexweinreb.github.io/posts/notepad_plus_plus_plugin/index.html</loc>
-    <lastmod>2026-11-30T23:42:49.354Z</lastmod>
+    <loc>https://alexweinreb.github.io/blog.html</loc>
+    <lastmod>2026-12-01T21:05:44.245Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexweinreb.github.io/index.html</loc>
+    <lastmod>2026-12-01T21:14:16.274Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexweinreb.github.io/posts/most_studied_genes/index.html</loc>
+    <lastmod>2026-11-30T23:42:49.352Z</lastmod>
+  </url>
+  <url>
+    <loc>https://alexweinreb.github.io/publications.html</loc>
+    <lastmod>2026-12-01T20:40:52.205Z</lastmod>
   </url>
 </urlset>
