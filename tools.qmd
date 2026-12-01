@@ -1,17 +1,12 @@
 ---
 title: "Tools"
 format: html
-description: "Apps and R packages, mostly for *C. elegans* research"
+description: "Apps and R packages, mostly for the *C. elegans* researcher"
 ---
 
 
-Some tools I've written along the way. Most are useful for people working with
-*C. elegans*; a couple are more general. Bug reports and suggestions are welcome
-on the GitHub repositories.
 
-## Worm tools
-
-### Web apps (no programming required)
+## Web apps (no programming required)
 
 ::: {.grid}
 
@@ -69,7 +64,7 @@ Draw the position of selected neurons on a schematic worm. Can be used to predic
 
 :::
 
-### R packages
+## R packages
 
 ::: {.grid}
 

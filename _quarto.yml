@@ -4,13 +4,13 @@ project:
     - icons/
 
 website:
-  title: "AlexWeinreb"
+  title: "Alexis Weinreb"
   site-url: https://alexweinreb.github.io
   navbar:
     right:
       - tools.qmd
       - publications.qmd
-      - about.qmd
+      - blog.qmd
 format:
   html:
     theme: cosmo
